@@ -1,0 +1,80 @@
+body {
+    background: #0e0e0e;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.switch-group {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 50px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.item span {
+    font-size: 18px;
+}
+
+.item input {
+    display: none;
+}
+
+.switch {
+    width: 70px;
+    height: 34px;
+    background: #444;
+    border-radius: 34px;
+    position: relative;
+    transition: 0.25s;
+}
+
+.switch::after {
+    content: "";
+    width: 28px;
+    height: 28px;
+    background: #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 3px;
+    left: 4px;
+    transition: 0.25s;
+}
+
+input:checked + .switch {
+    background: #00e676;
+}
+
+input:checked + .switch::after {
+    transform: translateX(34px);
+}
+
+/* trap button */
+.trap-zone {
+    position: relative;
+    height: 160px;
+    margin-top: 80px;
+}
+
+#all3 {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    padding: 14px 30px;
+    background: crimson;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
